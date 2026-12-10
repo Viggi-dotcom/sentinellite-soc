@@ -1,0 +1,16 @@
+TimeCreated,EventID,Computer,TargetUserName,IpAddress,LogonType,Status,Message
+2026-12-10T14:24:30Z,4624,WIN-DC01.corp.local,svc_backup,10.10.10.20,3,0x0,An account was successfully logged on.
+2026-12-10T14:25:01Z,4625,WIN-DC01.corp.local,Administrator,198.51.100.77,10,0xC000006D,An account failed to log on.
+2026-12-10T14:25:02Z,4625,WIN-DC01.corp.local,Administrator,198.51.100.77,10,0xC000006D,An account failed to log on.
+2026-12-10T14:25:03Z,4625,WIN-DC01.corp.local,Administrator,198.51.100.77,10,0xC000006D,An account failed to log on.
+2026-12-10T14:25:04Z,4625,WIN-DC01.corp.local,Administrator,198.51.100.77,10,0xC000006D,An account failed to log on.
+2026-12-10T14:25:05Z,4625,WIN-DC01.corp.local,Administrator,198.51.100.77,10,0xC000006D,An account failed to log on.
+2026-12-10T14:25:06Z,4625,WIN-DC01.corp.local,Administrator,198.51.100.77,10,0xC000006D,An account failed to log on.
+2026-12-10T14:25:07Z,4625,WIN-DC01.corp.local,Administrator,198.51.100.77,10,0xC000006D,An account failed to log on.
+2026-12-10T14:25:08Z,4625,WIN-DC01.corp.local,Administrator,198.51.100.77,10,0xC000006D,An account failed to log on.
+2026-12-10T14:25:09Z,4625,WIN-DC01.corp.local,Administrator,198.51.100.77,10,0xC000006D,An account failed to log on.
+2026-12-10T14:25:10Z,4625,WIN-DC01.corp.local,Administrator,198.51.100.77,10,0xC000006D,An account failed to log on.
+2026-12-10T14:25:11Z,4625,WIN-DC01.corp.local,Administrator,198.51.100.77,10,0xC000006D,An account failed to log on.
+2026-12-10T14:26:40Z,4624,WIN-DC01.corp.local,Administrator,198.51.100.77,10,0x0,An account was successfully logged on.
+BAD_TIMESTAMP,4625,WIN-DC01.corp.local,guest,invalid_ip,3,0xC000006D,Corrupted row test
+2026-12-10T14:27:00Z,4688,WIN-DC01.corp.local,SYSTEM,-,0,0x0,A new process has been created.

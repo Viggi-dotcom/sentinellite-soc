@@ -1,0 +1,24 @@
+Dec 10 14:18:02 ubuntu-web systemd[1]: Started Session 41 of user ops.
+Dec 10 14:20:01 ubuntu-web sshd[2410]: Failed password for invalid user admin from 192.168.56.101 port 51201 ssh2
+Dec 10 14:20:02 ubuntu-web sshd[2411]: Failed password for root from 192.168.56.101 port 51202 ssh2
+Dec 10 14:20:03 ubuntu-web sshd[2412]: Failed password for root from 192.168.56.101 port 51203 ssh2
+Dec 10 14:20:04 ubuntu-web sshd[2413]: Failed password for ubuntu from 192.168.56.101 port 51204 ssh2
+Dec 10 14:20:05 ubuntu-web sshd[2414]: Failed password for ubuntu from 192.168.56.101 port 51205 ssh2
+Dec 10 14:20:06 ubuntu-web sshd[2415]: Failed password for ubuntu from 192.168.56.101 port 51206 ssh2
+Dec 10 14:20:07 ubuntu-web sshd[2416]: Failed password for ubuntu from 192.168.56.101 port 51207 ssh2
+Dec 10 14:20:08 ubuntu-web sshd[2417]: Failed password for ubuntu from 192.168.56.101 port 51208 ssh2
+Dec 10 14:20:09 ubuntu-web sshd[2418]: Failed password for ubuntu from 192.168.56.101 port 51209 ssh2
+Dec 10 14:20:10 ubuntu-web sshd[2419]: Failed password for ubuntu from 192.168.56.101 port 51210 ssh2
+Dec 10 14:20:11 ubuntu-web sshd[2420]: Failed password for ubuntu from 192.168.56.101 port 51211 ssh2
+Dec 10 14:20:12 ubuntu-web sshd[2421]: Failed password for ubuntu from 192.168.56.101 port 51212 ssh2
+Dec 10 14:21:00 ubuntu-web CRON[2430]: pam_unix(cron:session): session opened for user root by (uid=0)
+CORRUPTED_SYSLOG_LINE_WITHOUT_TIMESTAMP_OR_HOST
+Dec 10 14:22:08 ubuntu-web sshd[2499]: Accepted password for ubuntu from 192.168.56.101 port 51902 ssh2
+Dec 10 14:23:05 ubuntu-web sshd[2510]: Failed password for alice from 185.220.101.42 port 40111 ssh2
+Dec 10 14:23:35 ubuntu-web sshd[2511]: Failed password for bob from 185.220.101.42 port 40112 ssh2
+Dec 10 14:24:05 ubuntu-web sshd[2512]: Failed password for charlie from 185.220.101.42 port 40113 ssh2
+Dec 10 14:24:35 ubuntu-web sshd[2513]: Failed password for devops from 185.220.101.42 port 40114 ssh2
+Dec 10 14:25:05 ubuntu-web sshd[2514]: Failed password for postgres from 185.220.101.42 port 40115 ssh2
+Dec 10 14:25:35 ubuntu-web sshd[2515]: Failed password for jenkins from 185.220.101.42 port 40116 ssh2
+Dec 10 14:26:00 ubuntu-web sshd[2520]: Accepted publickey for deploy from 10.10.10.25 port 39812 ssh2
+Dec 10 14:26:12 ubuntu-web sshd[2521]: Failed password for invalid user test from not_an_ip port 2222 ssh2
