@@ -4,7 +4,7 @@
 ![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue.svg)
 ![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
 
-A Python-based **Tier-1 SOC log ingestion, correlation, threat-intelligence enrichment, and incident ticketing pipeline**. SentinelLite SOC normalizes heterogeneous security logs into a unified schema, detects active attack patterns mapped to **MITRE ATT&CK**, enriches malicious IPs via **AbuseIPDB** (with 24-hour local JSON caching and an offline mock mode), deduplicates noisy alerts, and generates structured **JSON/CSV** exports alongside **Markdown Tier-1 Incident Tickets**.
+SentinelLite is a  Python-based Tier-1 SOC log ingestion, correlation, threat-intelligence enrichment, and incident ticketing pipeline. SentinelLite SOC normalizes heterogeneous security logs into a unified schema, detects active attack patterns mapped to MITRE ATT&CK, enriches malicious IPs via AbuseIPDB (with 24-hour local JSON caching and an offline mock mode), deduplicates noisy alerts, and generates structured JSON/CSV exports alongside Markdown Tier-1 Incident Tickets.
 
 ---
 
